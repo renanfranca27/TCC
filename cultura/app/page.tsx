@@ -1,4 +1,11 @@
+'use client'
+
 import Image from 'next/image'
+import { Swiper, SwiperSlide } from 'swiper/react'
+import { Navigation, Pagination, Autoplay } from 'swiper/modules'
+import 'swiper/css'
+import 'swiper/css/navigation'
+import 'swiper/css/pagination'
 
 const navItems = [
   { label: 'Início', href: '#inicio' },
@@ -83,6 +90,30 @@ const flavors = [
     description: 'Base do café da manhã regional',
     image: '/IMG/cuscuz.webp',
   },
+]
+
+
+const EventosFotos = [
+  {
+    title: 'Festival de Inverno de Ingá',
+    description: 'Evento anual que celebra a cultura local com música, dança, artesanato e gastronomia típica. Acontece no mês de julho, atraindo visitantes de toda a região.',
+    image: '/IMG/desfile-tradicao.png',
+  },
+  {
+    title: 'Festa de São Sebastião',
+    description: 'Tradicional festa religiosa que ocorre em janeiro, com procissões, missas e celebrações culturais. É um momento importante para a comunidade local.',
+    image: '/IMG/saoJoao.png',
+  },
+  {
+    title: 'Semana da Cultura de Ingá',
+    description: 'Evento que acontece em setembro, promovendo exposições, palestras e apresentações artísticas para destacar a riqueza cultural do município.',
+    image: '/IMG/forroTradicao.png',
+  },
+  {
+    title: 'Tradicional Festa de Aniversário de Ingá 3 de Novembro',
+    description: 'Realizado durante as festas juninas, este festival reúne grupos de quadrilha de toda a região para competições e apresentações, celebrando as tradições nordestinas.',
+    image: '/IMG/ingaAniversario.png',
+  }
 ]
 
 export default function Home() {
@@ -192,6 +223,48 @@ export default function Home() {
         </div>
       </section>
 
+      {/* EVENTOS */}
+      <section className="eventos-section">
+        <div className="container">
+          <div className="section-header">
+            <div className="section-header-left">
+              <span className="section-label">Eventos Culturais</span>
+              <h2>Festas e Celebrações de Ingá</h2>
+            </div>
+          </div>
+          <Swiper
+            modules={[Navigation, Pagination, Autoplay]}
+            navigation
+            pagination={{ clickable: true }}
+            autoplay={{ delay: 5000, disableOnInteraction: false }}
+            loop
+            spaceBetween={20}
+            slidesPerView={1}
+            breakpoints={{
+              640: { slidesPerView: 1 },
+              768: { slidesPerView: 2 },
+              1024: { slidesPerView: 3 },
+            }}
+            className="eventos-swiper"
+          >
+            {EventosFotos.map((item) => (
+              <SwiperSlide key={item.title}>
+                <article className="eventos-card">
+                  <div className="eventos-img-wrap">
+                    <Image src={item.image} alt={item.title} fill sizes="(max-width: 768px) 100vw, 33vw" className="eventos-img" />
+                  </div>
+                  <div className="eventos-body">
+                    <h3>{item.title}</h3>
+                    <p>{item.description}</p>
+                  </div>
+                </article>
+              </SwiperSlide>
+            ))}
+          </Swiper>
+        </div>
+      </section>
+
+
       {/* SABORES */}
       <section className="flavors-section container">
         <div className="section-header">
@@ -219,7 +292,20 @@ export default function Home() {
       <footer className="site-footer">
         <div className="container footer-inner">
           <div className="footer-left">
-            <Image src="/IMG/logo-inga.png" alt="Logo Ingá" width={120} height={36} />
+          <div className='LOGOS'>
+            <div>
+
+            <Image src="/IMG/logo-inga.png" alt="Logo Ingá" width={160} height={70} />
+
+            </div>
+
+          <div className=' logo-cultura'> 
+            <Image id='logo-cultura-1' src="/IMG/logoCultura.png" alt="Logo Cultura" width={160} height={70}/>
+
+          </div>
+
+
+          </div>
             <p>© 2026 Prefeitura Municipal de Ingá, PB</p>
           </div>
           <div className="footer-right">
