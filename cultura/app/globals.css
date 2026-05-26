@@ -39,33 +39,28 @@ button, input, textarea { font: inherit; }
   position: sticky;
   top: 0;
   z-index: 30;
-  background: #ffffff;
+  background: #191940;
   border-bottom: 1px solid rgba(15, 23, 42, 0.08);
-}
-
-.header-inner {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 0.75rem 0;
-}
-
-.logo-box {
-  display: inline-flex;
-  align-items: center;
-  padding: 0.5rem 1rem;
-  border-radius: 999px;
-  background: #0f172a;
-}
-
-nav {
+   height: 70px;
+  }
+  
+  .header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.75rem 0;
+    
+  }
+  
+  
+  nav {
   display: flex;
   gap: 2rem;
   align-items: center;
 }
 
 nav a {
-  color: #0f172a;
+  color: #ffffff;
   font-weight: 700;
   font-size: 0.82rem;
   text-transform: uppercase;

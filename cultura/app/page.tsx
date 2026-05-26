@@ -124,7 +124,7 @@ export default function Home() {
         <div className="container header-inner">
 
           <div className="logo">
-            <Image src="/IMG/logo-inga.png" alt="Logo Ingá" width={120} height={36} />
+            <Image src="/IMG/logocultura-Photoroom.svg" alt="Logo Ingá" width={140} height={60} />
           </div>
           
           
@@ -179,7 +179,7 @@ export default function Home() {
               <span>Pontos culturais</span>
             </div>
             <div className="stat-card">
-              <strong>28 mil</strong>
+              <strong>18.234 mil</strong>
               <span>Habitantes</span>
             </div>
           </div>
@@ -216,7 +216,7 @@ export default function Home() {
                     <span key={tag.label} className={`badge badge-${tag.color}`}>{tag.label}</span>
                   ))}
                 </div>
-                <a href="#" className="button small">Saiba mais</a>
+                <a href="https://profnetolira.blogspot.com/" className="button small">Saiba mais</a>
               </div>
             </article>
           ))}
@@ -293,14 +293,10 @@ export default function Home() {
         <div className="container footer-inner">
           <div className="footer-left">
           <div className='LOGOS'>
-            <div>
-
-            <Image src="/IMG/logo-inga.png" alt="Logo Ingá" width={160} height={70} />
-
-            </div>
+            
 
           <div className=' logo-cultura'> 
-            <Image id='logo-cultura-1' src="/IMG/logoCultura.png" alt="Logo Cultura" width={160} height={70}/>
+            <Image id='logo-cultura-1' src="/IMG/logocultura.png" alt="Logo Cultura" width={160} height={70}/>
 
           </div>
 
@@ -308,13 +304,13 @@ export default function Home() {
           </div>
             <p>© 2026 Prefeitura Municipal de Ingá, PB</p>
           </div>
-          <div className="footer-right">
+          <div className="footer-right gap-2">
             <div className="footer-links">
               <a href="#">Fale Conosco</a>
               <a href="#">Privacidade</a>
-              <a href="#">Acessibilidade</a>
+              <a href="#">Termos de Uso</a>
             </div>
-            <p className="footer-credit">© 2026 Renan Silva. Todos os direitos reservados.</p>
+            <a className="footer-credit" href="https://www.instagram.com/renan.franca_/">  © 2026 Renan Silva. Todos os direitos reservados.  </a>
           </div>
         </div>
       </footer>
